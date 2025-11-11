@@ -1,33 +1,52 @@
-# 🧠 Stroke Risk Prediction App
+# 🧠 Stroke Detection & Prediction App
 
-This AI-powered web app predicts the **risk of stroke** based on user health data using a trained **Random Forest Classifier**.
-
----
-
-## 🚀 Live Demo
-🎯 Click here to try the app now:  
-👉 [Live Stroke Prediction App](https://riyaamehta7-stroke-detection-prediction-app.streamlit.app)
+An interactive **Stroke Prediction Web App** built using **Machine Learning (Random Forest Classifier)** and **Streamlit**.  
+It predicts the likelihood of a person having a stroke based on various health parameters.
 
 ---
 
-## 🩺 About the Project
-- Built using **Python, Scikit-Learn, and Streamlit**
-- Trained on a healthcare dataset for stroke prediction
-- Uses features like age, BMI, glucose level, hypertension, and smoking habits
+## 🚀 [Live Demo on Streamlit](https://stroke-detection-prediction-app-mqtls9azbm7ujozmb2xnam.streamlit.app/)
 
 ---
 
-## 🧩 Technologies Used
-- Python  
-- Pandas, NumPy  
-- Scikit-learn  
-- Streamlit  
+## 📊 Overview
+This project aims to assist in early stroke risk detection using patient data.  
+The app allows users to input details like **age, hypertension, heart disease, BMI, and lifestyle factors**, and get an instant prediction.
 
 ---
 
-## ⚙️ Run Locally
-```bash
-git clone https://github.com/riyaamehta7/stroke-detection-prediction-app.git
-cd stroke-detection-prediction-app
-pip install -r requirements.txt
-streamlit run app.py
+## 🧩 Features
+✅ User-friendly **Streamlit web interface**  
+✅ Machine Learning model trained on real stroke dataset  
+✅ Instant prediction of stroke risk  
+✅ Visual and interactive design  
+✅ Fully deployed and accessible online  
+
+---
+
+## 🧠 Dataset
+The dataset used is **Stroke Prediction Dataset (Kaggle)**  
+It contains attributes such as:
+- Gender  
+- Age  
+- Hypertension  
+- Heart disease  
+- Marital status  
+- Work type  
+- Residence type  
+- Average glucose level  
+- BMI  
+- Smoking status  
+- Stroke (Target variable)
+
+---
+
+## 🧪 Model
+- Algorithm: **Random Forest Classifier**  
+- Frameworks: **Scikit-learn, Pandas, NumPy**  
+- Achieved Accuracy: ~85% (depending on dataset)
+
+---
+
+## ⚙️ Installation (Run Locally)
+1. Clone this repository  
